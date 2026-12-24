@@ -1,0 +1,6 @@
+# Meneruskan header Authorization ke PHP (diperlukan di Apache/XAMPP tertentu)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP:Authorization} ^(.*)
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%1]
+</IfModule>
