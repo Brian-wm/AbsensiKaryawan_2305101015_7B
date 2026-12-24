@@ -74,7 +74,7 @@ Daftar endpoint ada di [`backend/API.md`](backend/API.md), dokumentasi tabel di 
 ```
 AbsensiKaryawan/
 ├── mobile/
-│   └── AbsensiKaryawan/        Project Android Studio (Kotlin + Compose)
+│   └── AbsensiKaryawan_2305101015_7B/        Project Android Studio (Kotlin + Compose)
 │       └── app/src/main/java/com/example/absensikaryawan/
 │           ├── data/           Model JSON, Retrofit (ApiService), ApiConfig (alamat server)
 │           ├── ui/             ViewModel dan layar Compose
@@ -87,7 +87,10 @@ AbsensiKaryawan/
 │   ├── DOKUMENTASI.md          Penjelasan tabel
 │   └── screenshots/            Screenshot struktur dan isi tabel
 ├── screenshots/                Screenshot hasil implementasi aplikasi
+├── .gitignore               Daftar file yang tidak ikut diunggah
+├── .gitattributes           Pengaturan akhir baris (dibuat otomatis oleh Git)
 └── README.md
+
 ```
 
 ## Persyaratan Menjalankan Aplikasi
