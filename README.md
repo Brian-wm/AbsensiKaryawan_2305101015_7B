@@ -2,12 +2,12 @@
 
 ## Identitas Mahasiswa
 
-- Nama: [Nama Lengkap]
-- NIM: [NIM]
-- Kelas: [Kelas]
-- Program Studi: [Program Studi]
+- Nama: Marchellino Brian W.
+- NIM: 2305101015
+- Kelas: 7B
+- Program Studi: Teknik Informatika (TIF)
 - Mata Kuliah: Pemrograman Mobile
-- Tahun Akademik: [Tahun Akademik]
+- Tahun Akademik: 2026/2027 (Semester Ganjil)
 
 ## Deskripsi Proyek
 
@@ -117,7 +117,7 @@ dan ubah `BASE_URL`:
 | Perangkat | BASE_URL |
 |---|---|
 | Emulator Android | `http://10.0.2.2/absensi_api/` |
-| Smartphone (satu Wi-Fi) | `http://<IP-LAPTOP>/absensi_api/` contoh `http://192.168.1.10/absensi_api/` |
+| Smartphone (satu Wi-Fi) | `http://<IP-LAPTOP>/absensi_api/` contoh `http://192.168.1.5/absensi_api/` |
 
 IP laptop dilihat dengan perintah `ipconfig` (IPv4 Address). Alamat harus diakhiri tanda `/`.
 Jika HP tidak bisa terhubung, izinkan Apache di Windows Firewall (jaringan Private).
@@ -156,9 +156,6 @@ Email akun contoh: `budi@example.com`, `siti@example.com`, `agus@example.com`.
 - Aplikasi: folder [`screenshots/`](screenshots/)
 - Database (struktur dan isi tabel): folder [`database/screenshots/`](database/screenshots/)
 
-## File APK
-
-[Tuliskan tautan atau lokasi file APK jika ada, atau hapus bagian ini.]
 
 ## Referensi
 
